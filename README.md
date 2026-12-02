@@ -1,25 +1,26 @@
 # 🤖 Generative AI Chatbot
 
-Your personal AI-powered chatbot built with modern web technologies and Google's Gemini API!
+An AI-powered chatbot that helps users understand programming concepts, solve coding doubts, and explore Data Structures and Algorithms (DSA). Built using HTML, CSS, JavaScript, and the Google Gemini API.
 
-Artificial Intelligence is changing the way we interact with technology. I built this project to explore Generative AI and create a simple, interactive chatbot that allows users to communicate with an AI assistant through a web interface.
+## 🚀 Live Demo
 
-The project combines HTML, CSS, and JavaScript to provide a clean and user-friendly experience.
+[**View Live Project**](https://nishantkscode.github.io/Generative-AI-Chatbot/)
 
 ## ✨ Features
 
-- **AI-Powered Conversations:** Interact with an AI assistant using Google's Gemini API.
-- **Interactive Chat Interface:** Send messages and receive AI-generated responses.
-- **User-Friendly Design:** Simple and clean web interface.
-- **Real-Time Interaction:** Communicate with the chatbot directly through the browser.
-- **Modern Web Technologies:** Built using HTML, CSS, and JavaScript.
+- AI-powered conversational interface
+- Programming and DSA-related assistance
+- Real-time response generation using Google Gemini API
+- Interactive and user-friendly chat interface
+- Responsive design for different screen sizes
+- Simple and clean user experience
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Gemini API
+- **HTML5** – Website structure
+- **CSS3** – Styling and responsive design
+- **JavaScript** – Application logic and interactions
+- **Google Gemini API** – AI-powered responses
 
 ## 📂 Project Structure
 
@@ -31,64 +32,44 @@ Generative-AI-Chatbot/
 ├── script.js
 ├── package.json
 ├── package-lock.json
-├── .gitignore
 └── README.md
 ```
 
-## 🚀 Getting Started
+## ⚙️ How to Run Locally
 
-Follow these steps to run the project locally.
+1. Clone the repository:
 
-### 1. Clone the repository
+   ```bash
+   git clone https://github.com/Nishantkscode/Generative-AI-Chatbot.git
+   ```
 
-```bash
-git clone https://github.com/Nishantkscode/Generative-AI-Chatbot.git
-```
+2. Open the project folder in VS Code.
 
-### 2. Move into the project directory
+3. Open `index.html` using Live Server.
 
-```bash
-cd Generative-AI-Chatbot
-```
+4. Configure the Gemini API integration according to the API setup instructions in the source code.
 
-### 3. Install dependencies
+## 🔐 API Key Security
 
-```bash
-npm install
-```
+This project uses the Google Gemini API.
 
-### 4. Configure the Gemini API
+**Important:** Never publish a private API key in frontend JavaScript or commit it to a public GitHub repository. A secure backend is recommended to protect API credentials.
 
-If the project requires a Gemini API key, configure it using a secure backend or environment variable. Never publish your private API key in frontend JavaScript or GitHub.
+## 🎯 Learning Outcomes
 
-### 5. Run the application
+- Working with AI APIs
+- JavaScript and asynchronous programming
+- Building interactive web applications
+- Creating responsive user interfaces
+- Understanding AI-powered application development
 
-Open `index.html` in your browser or use the VS Code Live Server extension.
+## 👨‍💻 Developer
 
-## 🌐 Live Demo
+**Nishant Kumar Sharma**
 
-[Open Generative AI Chatbot](https://nishantkscode.github.io/Generative-AI-Chatbot/)
-
-## 🔮 What's Next?
-
-I would like to improve this project further by adding:
-
-- Better AI response handling.
-- Improved chat interface and user experience.
-- Conversation history.
-- More customization options.
-- Secure backend integration for API requests.
-
-## 👨‍💻 About This Project
-
-This project is one of my experiments with Generative AI and web development. While building it, I explored how frontend technologies can be used to create an interactive AI-powered application.
-
-I believe learning by building projects is one of the best ways to improve programming skills.
-
-**Developer:** Nishant Kumar Sharma
-
-**GitHub:** [@Nishantkscode](https://github.com/Nishantkscode)
+- GitHub: [Nishantkscode](https://github.com/Nishantkscode)
+- Repository: [Generative-AI-Chatbot](https://github.com/Nishantkscode/Generative-AI-Chatbot)
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+⭐ If you find this project interesting, feel free to explore the repository!
